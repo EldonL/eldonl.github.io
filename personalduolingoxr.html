@@ -8,8 +8,8 @@
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/personalproject.css">
     <script src="js/app.js" defer></script>
-    <script src="js/component/header.js" defer></script>
-    <script src="js/component/footer.js" defer></script>
+    <script src="js/component/footer2.js"></script>
+    <script src="js/component/header2.js" defer></script>
     <script src="js/component/logo.js" defer></script>
     <script src="js/component/personalprojectintro.js" defer></script>
     <script src="js/component/personalprojectstar.js" defer></script>
@@ -17,7 +17,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
 </head>
 <body>
-    <header-component></header-component>
+<section class="header2"><header2-component></header2-component></section>
+  
     <section class="intro bg-js-controlled">
         <personalprojectintro-component>
             <span slot ="title">DuoLingo XR - <span style="color: #EEC643; font-weight: bold;">WINNER of Mobile App to XR App AND Best Use of ShapesXR for Immersive Insiders XR Design Challenge</span></span>
@@ -25,7 +26,7 @@
             <video class="covervideo" poster="images_videos/PersonalProjects/DuoLingoXR/DevPostWinnerBadge.png" slot="webpageVideo" controls>
                 <source src="images_videos/PersonalProjects/DuoLingoXR/aA_FinalVideoDuolingoXR_XRDC_2024-25.mp4" type="video/mp4" >your browser does not support the video
             </video>           
-            <button slot="videoButton" onclick="OnLinkClick('https://devpost.com/software/duolingo-xr')">Watch video</button>>
+            <button slot="videoButton" onclick="OnLinkClick('https://devpost.com/software/duolingo-xr')">Devpost</button>>
             <!-- <button slot="websiteButton" onclick="OnLinkClick('https://drive.google.com/drive/folders/1pDZjMf38pfhNkuY_hukajSgVvbBJtcvW?usp=sharing')">Play game</button> -->
             <button slot="websiteButton" onclick="OnLinkClick('https://github.com/EldonL/LemonSharks')">Github Repo</button>
             <span slot ="description">DuolingoXR is more than just a mixed reality port of Duolingo—it’s an exploration of what happens when Duo,the mascot of Duolingo, escapes from your phone.</span>
@@ -85,9 +86,11 @@
 
 
 
-    <section class="footer-section bg-js-controlled" id="contact">
-        <footer-component></footer-component>
-    </section>
+   <section class="footer2-section" id="contact">
+    <div class="footer2">
+      <footer2-component></footer2-component>
+    </div>
+   </section>
 
 
     
