@@ -1,9 +1,15 @@
 .header2{
   position:fixed; 
   top:0;
-  left:  var(--page-margin); 
-  right:  var(--page-margin); 
+  left: var(--page-margin, 1rem);
+  right: var(--page-margin, 1rem);
   z-index:999;
-  opacity: 0;
+}
 
+.header2--hero{
+  opacity: 0;
+}
+
+.header2 > header2-component{
+  display:block;
 }

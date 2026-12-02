@@ -242,14 +242,16 @@ function getNavLinks() {
 
 window.addEventListener("scroll", () => {
 
-  const rect = hero.getBoundingClientRect();
+  if (hero) {
+    const rect = hero.getBoundingClientRect();
 
-  const raw = Math.min(Math.max(-rect.top / (rect.height - window.innerHeight), 0), 1);
+    const raw = Math.min(Math.max(-rect.top / (rect.height - window.innerHeight), 0), 1);
 
-  const delay = 0.7;
-  const progress = Math.max((raw - delay) / (1 - delay), 0);
+    const delay = 0.7;
+    const progress = Math.max((raw - delay) / (1 - delay), 0);
 
-  header.style.opacity = progress;
+    header.style.opacity = progress;
+  }
 
   
 let currentSection = null;
