@@ -7,9 +7,10 @@
     <title>Cubeats- Eldon Lin Portfolio</title>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/personalproject.css">
+    <link rel="stylesheet" href="css/header2.css">
     <script src="js/app.js" defer></script>
-    <script src="js/component/header.js" defer></script>
-    <script src="js/component/footer.js" defer></script>
+    <script src="js/component/footer2.js"></script>
+    <script src="js/component/header2.js" defer></script>
     <script src="js/component/logo.js" defer></script>
     <script src="js/component/personalprojectintro.js" defer></script>
     <script src="js/component/personalprojectstar.js" defer></script>
@@ -17,21 +18,21 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
 </head>
 <body>
-    <header-component></header-component>
+<section class="header2"><header2-component></header2-component></section>
     <section class="intro bg-js-controlled">
         <personalprojectintro-component>
             <span slot ="title">Cubeats - Coming soon to Meta Quest Store</span>
             <!-- <img class="coverimage" src="images_videos/PersonalProjects/DuoLingoXR/medium.png" slot="webpageImage"> -->
             <video class="covervideo" poster="images_videos/PersonalProjects/Cubeats/Cover_Art.png" slot="webpageVideo" controls>
             <source src="images_videos/PersonalProjects/Cubeats/Cubeats_Demo_Video.mp4" type="video/mp4" >your browser does not support the video</video>           
-            <button slot="videoButton" onclick="OnLinkClick('https://www.youtube.com/watch?v=BrrEg51D3SU')">Watch video</button>>
+            <button slot="videoButton" onclick="OnLinkClick('cubeats.html')">Website</button>>
             <!-- <button slot="websiteButton" onclick="OnLinkClick('https://drive.google.com/drive/folders/1pDZjMf38pfhNkuY_hukajSgVvbBJtcvW?usp=sharing')">Play game</button> -->
-            <button slot="websiteButton" onclick="OnLinkClick('https://devpost.com/software/cubeats')">Devpost</button>
-            <span slot ="description">VR rhythm puzzle game where the player acts as a music engineer. The goal is to rebuild a target musical sequence using physical, tactile objects instead of traditional graphs or charts</span>
+            <button slot="websiteButton" onclick="OnLinkClick('https://devpost.com/software/cubeats-i95ron')">Devpost</button>
+            <span slot ="description">Time to go on tour! Step onto the stage and dress up colorful Cubeats with different accessories to make them sing and dance. Match the right cubes and accessories to complete each sequence, create music across different genres, and put on an unforgettable show before time runs out!s</span>
             <span slot ="platform">Meta Quest 2/3</span>
             <span slot ="languages">C#</span>
             <span slot ="tools">Unity, Meta hand tracking,Github, ShapesXR</span>
-            <span slot ="timeline">Nov - Dec 2025</span>
+            <span slot ="timeline">Nov 2025- Present</span>
         </personalprojectintro-component>
 
 
@@ -67,8 +68,21 @@
                 <img class="starimage" src="images_videos/PersonalProjects/Cubeats/notessilouhette.gif" slot="action13image">
                 <span slot ="action14text">So grabbing was working...but the problem was I could still grab the cassette while it was in the cassette box and closed. I was able to add a check, when the cassette box is playing something - meaning it is closed, I disable the collider on the cassette tape - but more specifically the cassette tape that is in the cassette box. If the cassette box is not playing anything, then it is opened and cassette tape collider is reenabled!</span>
                 <img class="starimage" src="images_videos/PersonalProjects/Cubeats/cassettecollider.gif" slot="action14image">                   
+                <span slot ="action15text">In 2026. I have been demoing at different events such as Full Indie Summit, Games Link and online meta start developer</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/booth.jpeg" slot="action14image">
+                <span slot ="action16text">I received lots of feedback on how users wanted to feel like a DJ. So I switched out the cassette with a DJ player so user can rotate the disc to find shapes</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/booth.jpeg" slot="action16image">
+                <span slot ="action17text">Also added an ending experience so the user can feel like they are in a real DJ environment</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/booth.jpeg" slot="action17image">
+                <span slot ="action18text">Now we have 10 more songs from hiphop to house. As the level increases, the bpm goes up!</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/10levels.jpg" slot="action18image">
+                <span slot ="action19text">I also added a companion that helps the user navigate in each level as a new feature gets introduced</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/companion.jpg" slot="action19image">
+                <span slot ="action20text">Also added a star system where the user can try to achieve 3 stars the faster they finish the level!</a></span>                
+                <img class="starimage" src="images_videos/PersonalProjects/Cubeats/star.jpg" slot="action20image">
                 <span slot ="result1text">At the end, all the objects were interactable, pokable and grabbable! With the help of my other team members, we created a fun and engaging VR Rhythm puzzle!</a></span>                
                 <img class="starimage" src="images_videos/PersonalProjects/Cubeats/final.gif" slot="result1image">
+
             </personalprojectstar-component>
         </section>
 
@@ -76,9 +90,11 @@
 
 
 
-    <section class="footer-section bg-js-controlled" id="contact">
-        <footer-component></footer-component>
-    </section>
+   <section class="footer2-section" id="contact">
+    <div class="footer2">
+      <footer2-component></footer2-component>
+    </div>
+   </section>
 
 
     
