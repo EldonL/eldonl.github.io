@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Skills Starts Here - Eldon Lin Portfolio</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/workproject.css">
+    <link rel="stylesheet" href="css/header2.css">
+    <script src="js/app.js" defer></script>
+    <script src="js/component/footer2.js"></script>
+    <script src="js/component/header2.js" defer></script>
+    <script src="js/component/logo.js" defer></script>
+    <script src="js/component/workprojectintro.js" defer></script>
+    <script src="js/component/workprojectstar.js" defer></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+</head>
+<body>
+<section class="header2"><header2-component></header2-component></section>
+    <section class="intro bg-js-controlled">
+        <workprojectintro-component>
+            <span slot ="title">3D Skills Starts Here</span>
+            <img class="coverimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dmainmenu.png" slot="webpageImage">
+
+
+            <!-- <video class="covervideo" poster="images_videos/PersonalProjects/TechStarsHunt/TechStarsHuntCoverImage.PNG" slot="webpageVideo" controls>
+                <source src="images_videos/PersonalProjects/TechStarsHunt/TechStarsHuntVideo.mp4" type="video/mp4" >your browser does not support the video
+            </video> -->
+            <img slot="appstorebutton" src="images_videos/steam.png" onclick="OnLinkClick('https://store.steampowered.com/app/2836300/3D_Skills_Start_Here/')"></img>
+            <!-- <img slot="googleplaybutton" src="images_videos/googleplay.png" onclick="OnLinkClick('https://play.google.com/store/apps/details?id=com.abacus.booboosbandage&hl=en_CA')"></img> -->
+            <span slot ="description"></span>
+            <span slot ="platform">PC</span>
+            <span slot ="languages">C#</span>
+            <span slot ="tools">Unity, Blender</span>
+            <span slot ="timeline">Apr-Sep 2026</span>
+        </workprojectintro-component>
+
+
+        <section class="star bg-js-controlled">
+            <workprojectstar-component>
+            <span slot="situation">
+           I joined the team to help push the app forward so there are more modules for users to learn how to use Blender - 3d modelling tool. 
+            </span>
+            
+            <span slot="task">
+            I had the opportunity to improve existing features and implement new features. I implemented set origin to 3d cursor, rotate objects on current pivot location, undo, changing color/alpha on objects and many more features that exists in Blender into Unity!
+            </span>
+
+            <span slot="action1text">
+            One of the modules I got to implement is teaching the users to use a shortcut to move objects. I had to make sure the user can select a bomb, then pressing 'G', then the object will follow the cursor and into the cannon
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dmovebomb.gif" slot="action1image">       
+            
+            <span slot="action2text">
+            Then I had to teach the user how to scale objects. I made a module that makes the user have to match different items to the same size as its silhouette. The silhouette was a copy of the object but without colliders. Then I created a script that checks if the user has scaled the object to around the same size then the object would snap and the silhouette would disappear
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dmatchsize.gif" slot="action2image">           
+            
+            <span slot="action3text">
+            There was also a View selected feature in Blender. When an object is selected and View selected is pressed, the camera will move to the object. Since there was different ways to trigger view selected. I used scriptable objects to send and receive events. There was only one listener for view selected but many ways to invoke view selected. When it is pressed, the camera will check which object is selected and move to the position
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dviewselected.gif" slot="action3image">                
+            
+            <span slot="action4text">
+            I then implemented deleting and adding objects. Again there were many ways to delete and add them so using the same logic with scriptable objects, one listener for each and many ways to invoke it. Deleting/Adding the object had to also update the Scene Collection window, so I made sure that the object in the scene collection is tied to the object in the scene. 
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3ddeleteandadd.gif" slot="action4image">                
+            
+            <span slot="action5text">
+            A fun feature in Blender is changing colors. I implemented a color palette that allows the user to change both alpha and color of an object. 
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dcolorchange.gif" slot="action5image">                
+   
+            <span slot="action6text">
+            Another way to scale the objects is using the object properties. I had to make sure the values in the Transform matched the object in the scene. Here shows how I implemented the object property and how I can enter a value for scale or drag to change the scale which would modify the object in the scene.
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dscale.gif" slot="action6image">  
+
+            <span slot="action7text">
+            To make it fun for the user, I helped created a scene that makes the user have to scale and change color of a shop.
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dscaleandcolor.gif" slot="action7image">                
+            
+            <span slot="action8text">
+            In Blender, it can move the 3d cursor to change an objects pivot. I implemented a way where everytime an object is selected, that pivot would default to the center of that object. However, if user decides to change the pivot, then the 'center' would change. Then when that object is selected, the move/rotate/scale tool would be at the new pivot. This is select origin to 3D cursor
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/originto3dcursor.gif" slot="action8image">                
+    
+            <span slot="action9text">
+            Again, to make it more fun, we made the user have to change pivot of actual object's like a door's hinge, so they can try to rotate it to match a silhouette
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/originto3dcursordoor.gif" slot="action9image">                
+
+            <span slot="action10text">
+            I also implemented a undo feature where the user can undo everything they did such as scale, rotate, move, select, change color etc. I did this but keeping track of all the actions in a stack. If the  selects undo, I will check the stack, remove that action, and reverse that action in the scene
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/3dundo.gif" slot="action10image">   
+
+            <span slot="action11text">
+            Since this is a game, everytime a user completes a module, they get a reward! I implemented a way for the user to get 'cards' and will be saved locally on their computer
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/reward.gif" slot="action11image"> 
+
+
+            <span slot="action12text">
+            I also setup scriptable objects for 'cursors'. These are extra rewards for users to unlock as they progress and they can change the cursor skins. These cursor are stored in a CursorData scriptable objects and will be displayed on a cursor page when opened.
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/cursor.gif" slot="action12image"> 
+
+            <span slot="result1text">
+            In my short time here, I have helped create and improve 30 modules! All these modules are added into a map scene that the user can navigate
+            </span>
+            <img class="starimage" src="images_videos/ProfessionalExperience/xrio/3dskillsstartshere/map.png" slot="result1image">
+
+
+            </workprojectstar-component>
+        </section>
+
+    </section>
+
+
+
+
+   <section class="footer2-section" id="contact">
+    <div class="footer2">
+      <footer2-component></footer2-component>
+    </div>
+   </section>
+
+
+    
+    
+</body>
+</html>
