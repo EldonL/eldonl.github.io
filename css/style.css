@@ -397,6 +397,7 @@ body {
 
   .work-experiences .experiences .experience .right-side .apps{
     display:flex;
+    flex-wrap: wrap;
     gap:1rem;
   }
 
