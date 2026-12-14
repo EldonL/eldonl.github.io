@@ -7,24 +7,25 @@
     <title>UnderTheGUI - Eldon Lin Portfolio</title>
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/work.css">
+    <link rel="stylesheet" href="css/header2.css">
     <script src="js/app.js" defer></script>
     <script src="js/filtertab.js" defer></script>
-    <script src="js/component/header.js" defer></script>
-    <script src="js/component/footer.js" defer></script>
+    <script src="js/component/footer2.js"></script>
+    <script src="js/component/header2.js" defer></script>
     <script src="js/component/logo.js" defer></script>
     <script src="js/component/workintro.js" defer></script>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
 </head>
 <body>
-    <header-component></header-component>
+ <section class="header2"><header2-component></header2-component></section>
     <section class="intro bg-js-controlled">
         <div class="container">
             <workintro-component>
                 <div slot="title">UnderTheGUI</div>
                 <div slot="description">I was an instructor teaching Unity to high school students and Python to primary school students. I prepared each week's lesson for my classes that I teach. This allowed the students to learn at least 3 new topics and get to apply what they learned into their games.</div>
                 <button slot="websiteButton" onclick="OnLinkClick('https://utgacademy.com/')">Visit Site</button>
-                <img class="worklogo" src="images_videos/ProfessionalExperience/utg/underthegui.jpg" slot="workimage">
+                <img class="worklogo" src="images_videos/ProfessionalExperience/utg/underthegui.png" slot="workimage">
             </workintro-component>
         </div>
     </section>
@@ -62,9 +63,11 @@
         </div>
     </section>
 
-    <section class="footer-section bg-js-controlled" id="contact">
-        <footer-component></footer-component>
-    </section>
+   <section class="footer2-section" id="contact">
+    <div class="footer2">
+      <footer2-component></footer2-component>
+    </div>
+   </section>
 
 
     
