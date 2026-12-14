@@ -114,13 +114,14 @@ header2template.innerHTML=`
       display:flex;
       align-items: center; 
       background: #f3f4ff;
-      right: -100rem;
+      right: 0;
       width:50%; 
-      height: 100vh; //rely on the viewport full screen
-      transition: all ease-in-out 0.4s;
+      height: 100vh;
       z-index:-1;
       padding-top: 0rem;
-      transition: all ease-in-out 0.2s;
+      visibility:hidden;
+      clip-path: inset(0 0 0 100%);
+      transition: clip-path ease-in-out 0.2s, visibility 0s linear 0.2s;
     }
 
     .nav{
@@ -139,8 +140,9 @@ header2template.innerHTML=`
     }
 
     .nav_menu.active{
-      right:0;
-      transition: all ease-in-out 0.2s;
+      visibility:visible;
+      clip-path: inset(0);
+      transition-delay: 0s;
     }
 
     .nav_hamburger.active :nth-child(1){
